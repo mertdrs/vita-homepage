@@ -1,0 +1,103 @@
+export const siteContent = {
+  meta: {
+    title: "Vita-Platzhalter — Portfolio-Platzhalter",
+    description: "Beschreibung-Platzhalter für eine persönliche Vita und ausgewählte Arbeiten.",
+  },
+  navigation: {
+    brand: "Namens-Platzhalter",
+    readingMode: "Lesemodus",
+    visualMode: "Erlebnismodus",
+    soundOn: "Klang an",
+    soundOff: "Klang aus",
+    menu: "Kapitelübersicht",
+  },
+  hero: {
+    eyebrow: "Vita-Platzhalter · Jahr-Platzhalter",
+    lines: ["Headline-", "Platzhalter", "mit Haltung."],
+    intro: "Einleitungs-Platzhalter über Fokus, Arbeitsweise und den roten Faden dieser Vita.",
+    scroll: "Zum Erkunden scrollen",
+  },
+  chapters: [
+    {
+      number: "//01",
+      label: "Profil-Platzhalter",
+      title: "Zwischen System und Möglichkeit.",
+      body: "Absatz-Platzhalter für eine prägnante persönliche Einordnung. Hier steht später, welche Perspektive, Haltung und besondere Arbeitsweise die Person auszeichnet.",
+      aside: "Meta-Platzhalter · Fokus-Platzhalter",
+    },
+    {
+      number: "//02",
+      label: "Werdegang-Platzhalter",
+      title: "Stationen, die eine Linie bilden.",
+      body: "Absatz-Platzhalter zum beruflichen Weg. Keine erfundenen Stationen: Rollen, Zeiträume und Ergebnisse werden hier später konkret ergänzt.",
+      aside: "Zeitraum-Platzhalter · Rollen-Platzhalter",
+      listTitle: "Erfahrungen / Stationen",
+      list: [
+        { marker: "JETZT", title: "Rollen-Platzhalter", text: "Kurzer Platzhalter zu Verantwortung, Umfeld und Wirkung dieser Station." },
+        { marker: "DAVOR", title: "Projekt-Platzhalter", text: "Kurzer Platzhalter zu Aufgaben, Lernkurve und einem prägenden Ergebnis." },
+        { marker: "START", title: "Ausbildungs-Platzhalter", text: "Kurzer Platzhalter zum fachlichen Fundament und ersten Schwerpunkten." },
+      ],
+    },
+    {
+      number: "//03",
+      label: "Arbeiten-Platzhalter",
+      title: "Aus Gedanken werden Strukturen.",
+      body: "Absatz-Platzhalter für ausgewählte Projekte, Beiträge oder Fallstudien. Der spätere Text beschreibt Kontext, Verantwortung und Wirkung.",
+      aside: "Projekt-Platzhalter · Ergebnis-Platzhalter",
+      listTitle: "Skills / Interessen",
+      list: [
+        { marker: "01", title: "Strategie-Platzhalter", text: "Interessen-Platzhalter für Richtung, Recherche und klare Entscheidungen." },
+        { marker: "02", title: "Design-Platzhalter", text: "Skills-Platzhalter für Systeme, Interfaces und visuelle Erzählung." },
+        { marker: "03", title: "Technik-Platzhalter", text: "Skills-Platzhalter für Prototypen, Entwicklung und neue Werkzeuge." },
+        { marker: "04", title: "Menschen-Platzhalter", text: "Interessen-Platzhalter für Austausch, Teams und gemeinsame Wirkung." },
+      ],
+    },
+    {
+      number: "//04",
+      label: "Interessen & Skills",
+      title: "Neugier trifft Handwerk.",
+      body: "Eine wachsende Sammlung aus Themen, die mich antreiben, und Fähigkeiten, mit denen ich Ideen in Bewegung bringe.",
+      aside: "Entdecken · Verstehen · Gestalten",
+      showcases: [
+        {
+          number: "A",
+          title: "Interessen",
+          intro: "Themen, bei denen ich genauer hinsehe.",
+          items: [
+            { title: "Digitale Kultur", text: "Wie Technologie Alltag, Verhalten und Kommunikation verändert." },
+            { title: "Mobilität", text: "Neue Wege, Räume und die Freiheit, unterwegs Perspektiven zu wechseln." },
+            { title: "Musik & Klang", text: "Zwischen Entdeckung, Atmosphäre und dem richtigen Sound für den Moment." },
+            { title: "Menschen & Ideen", text: "Gespräche, Beobachtungen und ungewöhnliche Verbindungen als Inspiration." },
+          ],
+        },
+        {
+          number: "B",
+          title: "Skills",
+          intro: "Werkzeuge, mit denen aus Gedanken Ergebnisse werden.",
+          items: [
+            { title: "Konzept & Strategie", text: "Komplexität ordnen, Chancen erkennen und klare Richtungen entwickeln." },
+            { title: "Digital Design", text: "Visuelle Systeme und Interfaces mit Charakter, Struktur und Fokus." },
+            { title: "Prototyping", text: "Ideen früh erlebbar machen, testen und konsequent weiterentwickeln." },
+            { title: "Kommunikation", text: "Gedanken verständlich vermitteln und unterschiedliche Perspektiven verbinden." },
+          ],
+        },
+      ],
+    },
+    {
+      number: "//05",
+      label: "Ausblick-Platzhalter",
+      title: "Die Linie verzweigt sich. Nicht der Anspruch.",
+      body: "Absatz-Platzhalter zu Interessen, nächsten Herausforderungen und möglichen Formen der Zusammenarbeit.",
+      aside: "Interesse-Platzhalter · Verfügbarkeit-Platzhalter",
+    },
+  ],
+  contact: {
+    number: "//06",
+    label: "Kontakt-Platzhalter",
+    title: "Gesprächs-\nPlatzhalter?",
+    body: "Abschluss-Platzhalter für eine kurze, persönliche Einladung zum Austausch.",
+    link: "E-Mail-Platzhalter",
+    email: "mailto:email@platzhalter.de",
+    legal: "Impressum-Platzhalter · Datenschutz-Platzhalter",
+  },
+} as const;
